@@ -6,7 +6,7 @@ Run `groma lint` to check for architecture drift and possible duplicate logic:
 
 - **Architecture drift** checks the saved Markdown records directly (including
   `<groma-root>/relationships.md` in superprojects), without requiring installed
-  scanners. It reports stored authored or draft relationships whose file endpoint
+  scanners. It reports stored authored relationships whose file endpoint
   is missing on disk or has no component owner, plus components still holding
   waiting detached source relationship rows, with the `groma edit relation` or
   `groma remove relation` command to resolve them.
@@ -100,13 +100,14 @@ The covered languages are
 [Rust](scanners/rust/index.md#compared-operations),
 [Python](scanners/python/index.md#compared-operations),
 [Ruby](scanners/ruby/index.md#compared-operations),
-[PHP](scanners/php/index.md#compared-operations) and
+[PHP](scanners/php/index.md#compared-operations),
+[Elixir](scanners/elixir/index.md#compared-operations) and
 [Swift](scanners/swift/index.md#evidence-and-outlines), whose page states these
 rules under that heading. Each page lists the operations its scanner compares and
 its own exceptions, including whether a function literal assigned to a name is
 compared: TypeScript, JavaScript, Go, Vue and Swift compare those, while Java,
-C#, Rust, Python, Ruby and PHP treat every closure and lambda as an anonymous
-callback. The methods of an anonymous class, such as a TypeScript class
+C#, Rust, Python, Ruby, PHP and Elixir treat every closure and lambda as an
+anonymous callback. The methods of an anonymous class, such as a TypeScript class
 expression, a PHP `new class` or a Java anonymous class body, are compared in
 TypeScript, JavaScript, Vue and PHP and are anonymous callbacks in Java; the
 other languages cannot declare methods on an anonymous type. The Angular and React scanners
